@@ -1,13 +1,21 @@
-**Welcome to the WCF Wiki!**
+The WCF project does not use GitHub Wikis, but includes [documentation](https://github.com/dotnet/wcf/blob/master/Documentation/README.md) in the repo. We use the repo to enable the [GitHub Flow](https://guides.github.com/introduction/flow/index.html) on documentation, which the wiki does not provide. 
 
-This is the developer wiki for the Windows Communication Foundation repository. You can browse the wiki by selecting topics from the sidebar on the right. 
+Check out the following links to find helpful information about the WCF product and for contributing to and using the code in the repo.
 
-Learn about the project:
+### Learn about WCF & .NET Core
 
-- How to [build the repository](https://github.com/dotnet/wcf/wiki/Developer-Guide#building-the-repository).
-- How to [report issues](https://github.com/dotnet/wcf/wiki/Developer-Guide#reporting-issues).
-- [Contribution guidelines](https://github.com/dotnet/wcf/wiki/Contributing)
-- [Project priorities](https://github.com/dotnet/wcf/wiki/Developer-Guide#project-goals-and-priorities)
+- [Documentation](https://github.com/dotnet/wcf/blob/master/Documentation/README.md)
+- [.NET Core documentation](http://dotnet.readthedocs.org)
+
+### Contributing info
+
+- [Contibuting guidelines for this repo](https://github.com/dotnet/wcf/blob/master/Documentation/contributing.md)
+- [.NET Core Contribution guidelines](https://github.com/dotnet/corefx/blob/master/Documentation/contributing.md)
+
+### Using the repo
+
+- [Building the repo](https://github.com/dotnet/wcf/blob/master/Documentation/developer-guide.md#building-the-repository)
+- [Repo documentation](https://github.com/dotnet/wcf/tree/master/Documentation)
 
 This WCF repository is a member of the family of [.NET Foundation repositories](https://github.com/dotnet).
-More information can be found about contribution guidelines at [dotnet/corefx wiki] (https://github.com/dotnet/corefx/wiki).
+More information can be found about contribution guidelines at [dotnet/corefx documentation](https://github.com/dotnet/corefx/tree/master/Documentation).
